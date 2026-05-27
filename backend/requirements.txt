@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+gunicorn
+redis
+asyncpg
+pydantic
+pydantic-settings
+python-dotenv
+httpx
+aiosqlite
+aiomysql
+bcrypt
+python-jose[cryptography]
+python-multipart

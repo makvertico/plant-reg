@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s https://apisetu.gov.in/mord/lokos/srv/v1/as/shg?shg_code=04003435935 -H 'X-APISETU-APIKEY: df0caf635273bdf469fcfc79feb2078a09a6b3f8e3ec993b320ce978f578f586' -H 'X-APISETU-CLIENTID: in.gov.assam.asrlms' -H 'Scope: members' --insecure)",
+      "Bash(python3 -c ' *)"
+    ]
+  }
+}
